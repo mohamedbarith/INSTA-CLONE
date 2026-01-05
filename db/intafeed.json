@@ -1,0 +1,189 @@
+{
+  "feeds": [
+    {
+      "id": "1",
+      "username": "john_doe",
+      "profilePic": "https://randomuser.me/api/portraits/men/1.jpg",
+      "image": "https://picsum.photos/600/600?random=1",
+      "caption": "Enjoying the beach vibes 🌊☀️",
+      "likes": 120,
+      "comments": [
+        {
+          "username": "jane_doe",
+          "comment": "Looks awesome!"
+        },
+        {
+          "username": "alex_93",
+          "comment": "Wish I was there!"
+        }
+      ],
+      "timestamp": "2025-09-22T10:30:00Z"
+    },
+    {
+      "id": "2",
+      "username": "sara_lee",
+      "profilePic": "https://randomuser.me/api/portraits/women/2.jpg",
+      "image": "https://picsum.photos/600/600?random=2",
+      "caption": "Coffee first ☕❤️",
+      "likes": 87,
+      "comments": [
+        {
+          "username": "coffeeaddict",
+          "comment": "Yes please!"
+        }
+      ],
+      "timestamp": "2025-09-21T08:15:00Z"
+    },
+    {
+      "id": "3",
+      "username": "travel_boy",
+      "profilePic": "https://randomuser.me/api/portraits/men/3.jpg",
+      "image": "https://picsum.photos/600/600?random=3",
+      "caption": "Mountains are calling 🏔️",
+      "likes": 300,
+      "comments": [
+        {
+          "username": "hiker_girl",
+          "comment": "Where is this?"
+        }
+      ],
+      "timestamp": "2025-09-20T09:00:00Z"
+    },
+    {
+      "id": "4",
+      "username": "foodie_queen",
+      "profilePic": "https://randomuser.me/api/portraits/women/4.jpg",
+      "image": "https://picsum.photos/600/600?random=4",
+      "caption": "Sushi night 🍣❤️",
+      "likes": 145,
+      "comments": [
+        {
+          "username": "chef_mario",
+          "comment": "Yum!"
+        }
+      ],
+      "timestamp": "2025-09-19T17:45:00Z"
+    },
+    {
+      "id": "5",
+      "username": "city_lights",
+      "profilePic": "https://randomuser.me/api/portraits/men/5.jpg",
+      "image": "https://picsum.photos/600/600?random=5",
+      "caption": "Late night city walks 🌃",
+      "likes": 210,
+      "comments": [],
+      "timestamp": "2025-09-18T23:30:00Z"
+    },
+    {
+      "id": "6",
+      "username": "nature_gal",
+      "profilePic": "https://randomuser.me/api/portraits/women/6.jpg",
+      "image": "https://picsum.photos/600/600?random=6",
+      "caption": "Nature is healing 🌿🌺",
+      "likes": 178,
+      "comments": [
+        {
+          "username": "greenlife",
+          "comment": "So peaceful!"
+        }
+      ],
+      "timestamp": "2025-09-18T12:10:00Z"
+    }
+  ],
+  "reels": [
+    {
+      "id": "1",
+      "username": "john_doe",
+      "profilePic": "https://randomuser.me/api/portraits/men/1.jpg",
+      "videoUrl": "https://www.w3schools.com/html/mov_bbb.mp4",
+      "caption": "Skateboarding fun! 🛹🔥",
+      "likes": 220,
+      "views": 1500,
+      "timestamp": "2025-09-20T14:00:00Z"
+    },
+    {
+      "id": "2",
+      "username": "sara_lee",
+      "profilePic": "https://randomuser.me/api/portraits/women/2.jpg",
+      "videoUrl": "https://www.w3schools.com/html/movie.mp4",
+      "caption": "Sunset time-lapse 🌅",
+      "likes": 190,
+      "views": 1250,
+      "timestamp": "2025-09-19T18:45:00Z"
+    },
+    {
+      "id": "3",
+      "username": "dancer_boy",
+      "profilePic": "https://randomuser.me/api/portraits/men/7.jpg",
+      "videoUrl": "https://www.w3schools.com/html/mov_bbb.mp4",
+      "caption": "New dance moves 💃",
+      "likes": 300,
+      "views": 2200,
+      "timestamp": "2025-09-18T20:00:00Z"
+    },
+    {
+      "id": "4",
+      "username": "chef_girl",
+      "profilePic": "https://randomuser.me/api/portraits/women/8.jpg",
+      "videoUrl": "https://www.w3schools.com/html/movie.mp4",
+      "caption": "Quick pasta recipe 🍝👩‍🍳",
+      "likes": 275,
+      "views": 2100,
+      "timestamp": "2025-09-17T16:30:00Z"
+    },
+    {
+      "id": "5",
+      "username": "gamer_kid",
+      "profilePic": "https://randomuser.me/api/portraits/men/9.jpg",
+      "videoUrl": "https://www.w3schools.com/html/mov_bbb.mp4",
+      "caption": "Epic win! 🎮🔥",
+      "likes": 400,
+      "views": 3000,
+      "timestamp": "2025-09-16T22:15:00Z"
+    }
+  ],
+  "profile": {
+    "id": 1,
+    "username": "barith",
+    "profilePic": "https://i.natgeofe.com/k/afe51970-80c6-46c3-b047-4c407c72d874/bald-eagle-closeup_square.jpg"
+  },
+  "suggestions": [
+    {
+      "id": "1",
+      "username": "alex_93",
+      "profilePic": "https://randomuser.me/api/portraits/women/2.jpg"
+    },
+    {
+      "id": "2",
+      "username": "linda_smith",
+      "profilePic": "https://randomuser.me/api/portraits/women/2.jpg"
+    },
+    {
+      "id": "3",
+      "username": "mike_jones",
+      "profilePic": "https://randomuser.me/api/portraits/men/3.jpg"
+    },
+    {
+      "id": "4",
+      "username": "emma_watson",
+      "profilePic": "https://randomuser.me/api/portraits/men/5.jpg"
+    },
+    {
+      "id": "5",
+      "username": "chris_evans",
+      "profilePic": "https://randomuser.me/api/portraits/women/6.jpg"
+    }
+  ],
+  "followers": [
+    {
+      "id": "5",
+      "username": "chris_evans",
+      "profilePic": "https://randomuser.me/api/portraits/women/6.jpg"
+    },
+    {
+      "id": "4",
+      "username": "emma_watson",
+      "profilePic": "https://randomuser.me/api/portraits/men/5.jpg"
+    }
+  ]
+}
